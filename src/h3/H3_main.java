@@ -10,6 +10,5 @@ public class H3_main {
 		
 		System.out.print(b.getName()+" "+b.getGebJahr()+" "+b.getAlter());
 		
-		
 	}
 }
